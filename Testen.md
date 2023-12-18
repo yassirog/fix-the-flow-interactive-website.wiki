@@ -12,4 +12,4 @@ Betere kleurcontrast bijvoorbeeld in de navbar, artikelen hebben wel goede contr
 
 **Test met gebruikers**
 
-Rosa heeft mijn site getest, hij zei gelijk dat mijn site kaal was. Hij vertelde me dat ik foto's erin moest zetten en niet alleen tekst zodat mijn site fijner was om te lezen. Doordat er weinig gebeurt op mijn site was het volgens hem wel duidelijk.
+Rosa heeft mijn site getest, zij zei gelijk dat mijn site kaal was. Zij vertelde me dat ik foto's erin moest zetten en niet alleen tekst zodat mijn site fijner was om te lezen. Doordat er weinig gebeurt op mijn site was het volgens haar wel duidelijk.
