@@ -4,7 +4,7 @@ Tussen een donkere thema en lichte thema kiezen
 
 **Scenario**
 
-Een potentiële klant van b-RAIN zou een donkere thema willen, omdat het voor diegene fijn is om te kijken/lezen in een donkere thema.
+Een potentiële klant van b-RAIN zou een donkere thema willen, omdat het voor diegene fijn is om te kijken/lezen in een donkere thema. Vele mensen weten niet dat je een lichte/donkere thema op je apparaat kan instellen, dus een duidelijke knop maakt dat eenvoudiger.
 
 **Proeftest**
 
