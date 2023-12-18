@@ -11,4 +11,4 @@ Als je op de knop hebt geklikt verandert de knop tekst naar "Licht" en heel de w
 (De pijl laat zien dat de knop tekst ook verandert is naar Licht, zodra je weer op de knop drukt verandert de hele website in de normale lichte thema.)
 
 ## Progressive Disclosure
-Wat er eigenlijk gebeurt is dat wanneer je op de knop drukt je toggled tussen 2 thema's de donkere en lichte thema. 
+Wat er eigenlijk gebeurt is dat wanneer je op de knop drukt je wisselt tussen 2 thema's de donkere en lichte thema. 
