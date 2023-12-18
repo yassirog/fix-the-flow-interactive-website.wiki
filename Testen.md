@@ -8,7 +8,7 @@ Een potentiële klant van b-RAIN zou een donkere thema willen, omdat het voor di
 
 **Proeftest**
 
-Betere kleurcontrast bijvoorbeeld in de navbar, artikelen hebben wel goede contrast en zijn fijn om te lezen.
+Betere kleurcontrast bijvoorbeeld in de navbar, artikelen hebben wel goede contrast en zijn fijn om te lezen. Foto's toevoegen in de site.
 
 **Test met gebruikers**
 
