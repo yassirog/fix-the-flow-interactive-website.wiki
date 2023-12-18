@@ -8,6 +8,7 @@ Als je op de knop hebt geklikt verandert de knop tekst naar "Licht" en heel de w
 
 <img width="725" alt="image" src="https://github.com/yassirog/fix-the-flow-interactive-website/assets/144006281/30faffbb-32ba-4c04-9d6f-7e2aa511d43a">
 
-( De pijl laat zien dat de knop tekst ook verandert is naar Licht, zodra je weer op de knop drukt verandert de hele website in de normale lichte thema. )
-## Progressive Disclosure
+(De pijl laat zien dat de knop tekst ook verandert is naar Licht, zodra je weer op de knop drukt verandert de hele website in de normale lichte thema.)
 
+## Progressive Disclosure
+Wat er eigenlijk gebeurt is dat wanneer je op de knop drukt je toggled tussen 2 thema's de donkere en lichte thema. 
