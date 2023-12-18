@@ -6,8 +6,8 @@ Ik heb een knop staan als je op de knop "Donker" drukt verandert de gehele websi
 ## Feedforward
 Als je op de knop hebt geklikt verandert de knop tekst naar "Licht" en heel de website verandert in een donkere thema.
 
-<img width="720" alt="image" src="https://github.com/yassirog/fix-the-flow-interactive-website/assets/144006281/6b1ec4ff-afa1-48a1-9ac7-07334075debb">
+<img width="725" alt="image" src="https://github.com/yassirog/fix-the-flow-interactive-website/assets/144006281/30faffbb-32ba-4c04-9d6f-7e2aa511d43a">
 
-
+( De pijl laat zien dat de knop tekst ook verandert is naar Licht, zodra je weer op de knop drukt verandert de hele website in de normale lichte thema. )
 ## Progressive Disclosure
 
