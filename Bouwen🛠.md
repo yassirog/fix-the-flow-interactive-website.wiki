@@ -55,5 +55,4 @@ Mijn JS zorgt er voor wanneer je op de knop drukt dat mijn body en sections vera
 });
 ```
 _Wat ik hierboven heb gedaan is een eventListener te gebruiken bij een click event op de knop met de ID: "navButton" zodra er wordt geklikt op de button zullen mijn textcontainers, en body veranderen van thema.
-
 Daarnaast heb ik ook de tekst verandert als je in de donker thema zit verandert het tekst naar "Licht", zodat je als je weer in het lichte thema wilt het duidelijk is dat je op hetzelfde knop moet klikken. Dit werkt in beide kanten, dus verandert de tekst naar "Licht" en "Donker"._
