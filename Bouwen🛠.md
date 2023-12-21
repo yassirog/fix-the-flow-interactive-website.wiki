@@ -1,5 +1,7 @@
-Ik heb een dark/light mode ingebouwd doormiddel van Javascript.
+# Darkmode / Lightmode -- JavaScript
+Ik heb een dark/light mode ingebouwd doormiddel van Javascript. Als je op de knop drukt verandert de site naar een dark of lightmode.
 
+## HTML
 Ik heb bij mijn navbar een button toegevoegd met de naam "Donker"
 
 ```HTML
