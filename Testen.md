@@ -32,3 +32,15 @@ _(De pijl laat zien dat de knop tekst ook verandert is naar Licht, zodra je weer
 **Progressive Disclosure**
 
 Wat er eigenlijk gebeurt is dat wanneer je op de knop drukt je wisselt tussen 2 thema's de donkere en lichte thema. 
+
+## Zero State
+
+**Wat is er?**
+Je wilt weten wat b-RAIN is en wat het doet.
+
+**Waar ben je?**
+Je bent op een pagina met alle informatie over b-RAIN, je kan lezen wat ze zijn en wat ze doen.
+
+**Waar kan je naartoe?**
+Via een formulier onderaan op het pagina kan je je aanmelden of via de knop "Onze website" ga je rechtstreeks naar de pagina van spatwater zelf.
+
