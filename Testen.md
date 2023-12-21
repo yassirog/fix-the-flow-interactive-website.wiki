@@ -15,14 +15,15 @@ Betere kleurcontrast bijvoorbeeld in de navbar, artikelen hebben wel goede contr
 Rosa heeft mijn site getest, zij zei gelijk dat mijn site kaal was. Zij vertelde me dat ik foto's erin moest zetten en niet alleen tekst zodat mijn site fijner was om te lezen. Doordat er weinig gebeurt op mijn site was het volgens haar wel duidelijk.
 
 # User Interface Design
-** Feedback**
+
+**Feedback**
 
 Ik heb een knop staan als je op de knop "Donker" drukt verandert de gehele website naar een donkere thema.
 
 <img width="722" alt="image" src="https://github.com/yassirog/fix-the-flow-interactive-website/assets/144006281/f050c144-4d67-44f4-a0d6-abb4d3b02b37">
 
-**Feedforward**
 
+**Feedforward**
 Als je op de knop hebt geklikt verandert de knop tekst naar "Licht" en heel de website verandert in een donkere thema.
 
 <img width="725" alt="image" src="https://github.com/yassirog/fix-the-flow-interactive-website/assets/144006281/30faffbb-32ba-4c04-9d6f-7e2aa511d43a">
