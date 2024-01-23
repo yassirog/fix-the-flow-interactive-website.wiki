@@ -58,6 +58,8 @@ Wat ik hierboven heb gedaan is een eventListener te gebruiken bij een click even
 
 Daarnaast heb ik ook de tekst verandert als je in de donker thema zit verandert het tekst naar "Licht", zodat je als je weer in het lichte thema wilt het duidelijk is dat je op hetzelfde knop moet klikken. Dit werkt in beide kanten, dus verandert de tekst naar "Licht" en "Donker".
 
+
+## Code conventies
 Conventies:
 * Alle classes in engels
 * 1 wit regel
